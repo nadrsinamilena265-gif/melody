@@ -2,5 +2,4 @@ User-agent: *
 Disallow: /galery/
 Disallow: /admin/
 Allow: /
-
-Sitemap: 
+Sitemap: https://nadrsinamilena265-gif.github.io/melody/sitemap.xml

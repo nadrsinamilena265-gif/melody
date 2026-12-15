@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /galery/
+Disallow: /admin/
+Allow: /
+
+Sitemap: 

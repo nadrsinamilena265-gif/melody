@@ -3642,3 +3642,294 @@ textarea.form-input {
 ::-webkit-scrollbar-thumb:hover {
     background: #ffb0d8;
 }
+/* СТРАНИЦА ОШИБКИ 404 */
+.error-404-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 120px 5% 60px;
+    background: linear-gradient(180deg, #040404 0%, #151515 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.error-404-container::before {
+    content: '';
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    width: 500px;
+    height: 500px;
+    background: radial-gradient(circle, rgba(255, 193, 224, 0.08) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.error-404-container::after {
+    content: '';
+    position: absolute;
+    bottom: 10%;
+    right: 15%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(152, 156, 154, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.error-404-card {
+    backdrop-filter: blur(15px);
+    border-radius: 32px;
+    padding: 60px 50px;
+    max-width: 700px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.error-404-visual {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.error-404-number {
+    font-family: 'Widock', sans-serif;
+    font-size: 120px;
+    font-weight: bold;
+    background: linear-gradient(135deg, #ffc1e0 0%, #ff6eb0 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    line-height: 1;
+    text-shadow: 0 0 60px rgba(255, 193, 224, 0.3);
+    position: relative;
+    z-index: 2;
+}
+
+.error-404-decoration {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(255, 193, 224, 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    z-index: 1;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }
+    50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.8; }
+}
+
+.error-404-title {
+    font-family: 'Widock', sans-serif;
+    font-size: 36px;
+    color: #e3e5e4;
+    margin: 0 0 16px 0;
+    letter-spacing: 2px;
+}
+
+.error-404-text {
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 16px;
+    color: #989c9a;
+    line-height: 1.6;
+    margin: 0 0 32px 0;
+}
+
+.error-404-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.error-404-btn {
+    padding: 14px 32px;
+    border-radius: 40px;
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.error-404-btn-primary {
+    background: linear-gradient(135deg, #ffc1e0, #ff6eb0);
+    border: 1px solid #ffc1e0;
+    color: #040404;
+}
+
+.error-404-btn-primary:hover {
+    background: linear-gradient(135deg, #ffb0d8, #ffc1e0);
+    box-shadow: 0 8px 25px rgba(255, 193, 224, 0.4);
+}
+
+.error-404-btn-secondary {
+    background: transparent;
+    border: 1px solid #e3e5e4;
+    color: #e3e5e4;
+}
+
+.error-404-btn-secondary:hover {
+    background: rgba(227, 229, 228, 0.1);
+    border-color: #ffc1e0;
+    color: #ffc1e0;
+}
+
+.error-404-search {
+    margin-bottom: 32px;
+}
+
+.error-404-form {
+    display: flex;
+    gap: 12px;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.error-404-input {
+    flex: 1;
+    padding: 14px 20px;
+    border-radius: 40px;
+    border: 1px solid #4b4949;
+    background: rgba(227, 229, 228, 0.08);
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 14px;
+    color: #e3e5e4;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.error-404-input:focus {
+    border-color: #ffc1e0;
+    background: rgba(227, 229, 228, 0.15);
+    box-shadow: 0 0 0 2px rgba(255, 193, 224, 0.2);
+}
+
+.error-404-input::placeholder {
+    color: #4b4949;
+}
+
+.error-404-submit {
+    padding: 14px 28px;
+    border-radius: 40px;
+    background: #ffc1e0;
+    border: none;
+    color: #040404;
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.error-404-submit:hover {
+    background: #ffb0d8;
+    box-shadow: 0 4px 15px rgba(255, 193, 224, 0.4);
+}
+
+.error-404-hint {
+    background: rgba(4, 4, 4, 0.5);
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid #4b4949;
+}
+
+.error-404-hint p {
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 14px;
+    color: #989c9a;
+    margin: 0 0 12px 0;
+}
+
+.error-404-links {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.error-404-links a {
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 13px;
+    color: #ffc1e0;
+    text-decoration: none;
+    transition: all 0.2s ease;
+    padding: 6px 12px;
+    border-radius: 20px;
+    background: rgba(255, 193, 224, 0.1);
+}
+
+.error-404-links a:hover {
+    background: rgba(255, 193, 224, 0.2);
+    color: #ffb0d8;
+    transform: translateY(-1px);
+}
+
+/* Адаптивность для страницы 404 */
+@media (max-width: 768px) {
+    .error-404-container {
+        padding: 100px 16px 40px;
+    }
+    
+    .error-404-card {
+        padding: 40px 24px;
+    }
+    
+    .error-404-number {
+        font-size: 80px;
+    }
+    
+    .error-404-title {
+        font-size: 28px;
+    }
+    
+    .error-404-text {
+        font-size: 14px;
+    }
+    
+    .error-404-actions {
+        flex-direction: column;
+    }
+    
+    .error-404-btn {
+        width: 100%;
+    }
+    
+    .error-404-form {
+        flex-direction: column;
+    }
+    
+    .error-404-submit {
+        width: 100%;
+    }
+    
+    .error-404-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .error-404-number {
+        font-size: 60px;
+    }
+    
+    .error-404-title {
+        font-size: 24px;
+    }
+    
+    .error-404-card {
+        padding: 30px 20px;
+    }
+}

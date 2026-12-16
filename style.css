@@ -3933,3 +3933,145 @@ textarea.form-input {
         padding: 30px 20px;
     }
 }
+/* СЕКЦИЯ О МАГАЗИНЕ НА ГЛАВНОЙ */
+.about-store-section {
+    background: linear-gradient(180deg, #151515 0%, #040404 100%);
+    padding: 80px 5%;
+}
+
+.about-store-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-store-title {
+    font-family: 'Widock', sans-serif;
+    font-size: 48px;
+    color: #ffc1e0;
+    text-align: center;
+    margin-bottom: 48px;
+    letter-spacing: 2px;
+}
+
+.about-store-content {
+    background: rgba(43, 43, 42, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid #4b4949;
+    border-radius: 24px;
+    padding: 48px;
+}
+
+.about-store-content h3 {
+    font-family: 'Widock', sans-serif;
+    font-size: 28px;
+    color: #ffc1e0;
+    margin: 32px 0 16px;
+}
+
+.about-store-content p {
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 16px;
+    color: #e3e5e4;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.about-store-content ul {
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+}
+
+.about-store-content ul li {
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 16px;
+    color: #e3e5e4;
+    line-height: 1.8;
+    padding: 8px 0 8px 24px;
+    position: relative;
+}
+
+.about-store-content ul li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: #ffc1e0;
+    font-size: 20px;
+}
+
+/* КОНТЕНТ СТРАНИЦЫ О НАС */
+.about-content-section {
+    background: linear-gradient(180deg, #151515 0%, #040404 100%);
+    padding: 80px 5%;
+}
+
+.about-content-container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.about-content-title {
+    font-family: 'Widock', sans-serif;
+    font-size: 42px;
+    color: #ffc1e0;
+    text-align: center;
+    margin-bottom: 48px;
+    letter-spacing: 1px;
+}
+
+.about-content-block {
+    background: rgba(43, 43, 42, 0.6);
+    backdrop-filter: blur(10px);
+    border: 1px solid #4b4949;
+    border-radius: 24px;
+    padding: 40px;
+    margin-bottom: 32px;
+}
+
+.about-content-block h3 {
+    font-family: 'Widock', sans-serif;
+    font-size: 28px;
+    color: #ffc1e0;
+    margin: 0 0 20px;
+}
+
+.about-content-block p {
+    font-family: 'AAOrdinar-Bold', sans-serif;
+    font-size: 16px;
+    color: #e3e5e4;
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.about-content-block p:last-child {
+    margin-bottom: 0;
+}
+
+/* Адаптивность для новых секций */
+@media (max-width: 768px) {
+    .about-store-section,
+    .about-content-section {
+        padding: 50px 16px;
+    }
+    
+    .about-store-title,
+    .about-content-title {
+        font-size: 32px;
+    }
+    
+    .about-store-content,
+    .about-content-block {
+        padding: 24px;
+    }
+    
+    .about-store-content h3,
+    .about-content-block h3 {
+        font-size: 22px;
+    }
+    
+    .about-store-content p,
+    .about-content-block p,
+    .about-store-content ul li {
+        font-size: 14px;
+    }
+}

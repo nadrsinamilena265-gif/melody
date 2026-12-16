@@ -2,237 +2,346 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MELODY — Виниловый магазин</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="icon.PNG">
-    <meta name="google-site-verification" content="DC7eh-1QwFglOTevBbEEXvuG11g2qck5vcSV4AJ_gPE" />
 </head>
 <body>
-
-<header class="header">
-    <div class="header-container">
-        <div class="logo"><a href="index.html" class="logo-font">melody</a></div>
-        <input type="checkbox" id="menu-toggle" class="menu-toggle">
-        <label for="menu-toggle" class="menu-btn"><span></span><span></span><span></span></label>
-        <nav class="mobile-nav">
-            <div class="mobile-nav-inner">
-                <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
-                <a href="catalog.html" class="nav_link">КАТАЛОГ</a>
-                <a href="about.html" class="nav_link">О НАС</a>
-                <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
-                <a href="cart.html" class="nav_link cart-link-mobile">КОРЗИНА <span class="cart-badge-mobile">2</span></a>
+    <header class="header">
+        <div class="header-container">
+            <a href="index.html" class="logo-font">melody</a>
+            <nav class="nav desktop-nav">
+                <ul class="navigation">
+                    <li><a href="index.html" class="nav_link">ГЛАВНАЯ</a></li>
+                    <li><a href="catalog.html" class="nav_link">КАТАЛОГ</a></li>
+                    <li><a href="about.html" class="nav_link">О НАС</a></li>
+                    <li><a href="contacts.html" class="nav_link">КОНТАКТЫ</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="cart.html" class="nav_link">КОРЗИНА </a><a href="cart.html" class="cart-badge">2</a>
                 <a href="login.html" class="nav_link">ВХОД</a>
             </div>
-        </nav>
-        <nav class="desktop-nav">
-            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
-            <a href="catalog.html" class="nav_link">КАТАЛОГ</a>
-            <a href="about.html" class="nav_link">О НАС</a>
-            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
-            <a href="cart.html" class="nav_link cart-link">КОРЗИНА <span class="cart-badge">2</span></a>
-            <a href="login.html" class="nav_link">ВХОД</a>
-        </nav>
-    </div>
-</header>
-
-<section class="slider-new" id="main">
-    <div class="slider-section">
-        <div class="slides">
-            <input type="radio" name="slider" id="slide1" checked>
-            <input type="radio" name="slider" id="slide2">
-            <input type="radio" name="slider" id="slide3">
-
-            <div class="slide slide1">
-                <div class="slide-bg slide-bg-desktop" style="background-image: url('slide1.png');"></div>
-                <div class="slide-bg slide-bg-mobile" style="background-image: url('slide1-mobile.jpg');"></div>
-                <div class="slide-content slide-content--right-bottom">
-                    <h2 class="slide-title">Новинки</h2>
-                    <p class="slide-text">Свежие поступления винила. Первыми слушайте лучшие альбомы.</p>
-                    <a href="#novelties" class="slide-btn">К НОВИНКАМ</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <nav class="mobile-nav">
+                <div class="mobile-nav-inner">
+                    <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+                    <a href="catalog.html" class="nav_link">КАТАЛОГ</a>
+                    <a href="about.html" class="nav_link">О НАС</a>
+                    <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+                    <a href="cart.html" class="nav_link">КОРЗИНА <span class="cart-badge-mobile">2</span></a>
+                    <a href="login.html" class="nav_link">ВХОД</a>
                 </div>
-            </div>
-
-            <div class="slide slide2">
-                <div class="slide-bg slide-bg-desktop" style="background-image: url('slide2.png');"></div>
-                <div class="slide-bg slide-bg-mobile" style="background-image: url('slide2-mobile.jpg');"></div>
-                <div class="slide-content slide-content--left-bottom">
-                    <h2 class="slide-title">Хиты</h2>
-                    <p class="slide-text">Легендарные альбомы, которые обязаны быть в вашей коллекции.</p>
-                    <a href="#popular" class="slide-btn">К ХИТАМ</a>
-                </div>
-            </div>
-
-            <div class="slide slide3">
-                <div class="slide-bg slide-bg-desktop" style="background-image: url('slide3.png');"></div>
-                <div class="slide-bg slide-bg-mobile" style="background-image: url('slide3-mobile.jpg');"></div>
-                <div class="slide-content slide-content--right-bottom">
-                    <h2 class="slide-title">Акции</h2>
-                    <p class="slide-text">Скидки до 30% на коллекционные издания. Успейте!</p>
-                    <a href="#promo-sales" class="slide-btn">К АКЦИЯМ</a>
-                </div>
-            </div>
-
-            <div class="main-slider-arrows">
-                <label for="slide2" class="main-arrow main-arrow-right"></label>
-                <label for="slide1" class="main-arrow main-arrow-left"></label>
-                <label for="slide3" class="main-arrow main-arrow-right"></label>
-                <label for="slide2" class="main-arrow main-arrow-left"></label>
-            </div>
+            </nav>
         </div>
-    </div>
-</section>
+    </header>
 
-<section class="home-sections container">
-    <section class="popular-promo novelties" id="novelties">
-        <div class="promo-container">
-            <h2 class="section-title">НОВИНКИ</h2>
-            <div class="promo-grid">
-                <div class="promo-card">
-                    <div class="card-image">
-                        <span class="badge badge-new">НОВИНКА</span>
-                        <img src="arirang-cover.JPG" alt="BTS — ARIRANG">
+    <main>
+        <!-- Слайдер -->
+        <section class="slider-new">
+            <div class="slider-section">
+                <div class="slides">
+                    <input type="radio" name="slider" id="slide1" checked>
+                    <input type="radio" name="slider" id="slide2">
+                    <input type="radio" name="slider" id="slide3">
+                    
+                    <div class="slide slide1">
+                        <div class="slide-bg slide-bg-desktop" style="background-image: url('img/slide1.jpg');"></div>
+                        <div class="slide-bg slide-bg-mobile" style="background-image: url('img/slide1-mobile.jpg');"></div>
+                        <div class="slide-content slide-content--left-bottom">
+                            <h2 class="slide-title">Новинки</h2>
+                            <p class="slide-text">Свежие поступления винила. Первыми слушайте лучшие альбомы.</p>
+                            <a href="#novelties" class="slide-btn">К НОВИНКАМ</a>
+                        </div>
                     </div>
-                    <div class="card-content">
-                        <h3>ARIRANG</h3>
-                        <p class="product-artist-mini">BTS</p>
-                        <div class="price"><span class="new-price">5 490 ₽</span></div>
-                        <a href="arirang.html" class="card-btn">ПОДРОБНЕЕ →</a>
+                    
+                    <div class="slide slide2">
+                        <div class="slide-bg slide-bg-desktop" style="background-image: url('img/slide2.jpg');"></div>
+                        <div class="slide-bg slide-bg-mobile" style="background-image: url('img/slide2-mobile.jpg');"></div>
+                        <div class="slide-content slide-content--right-bottom">
+                            <h2 class="slide-title">Хиты</h2>
+                            <p class="slide-text">Легендарные альбомы, которые обязаны быть в вашей коллекции.</p>
+                            <a href="#popular" class="slide-btn">К ХИТАМ</a>
+                        </div>
+                    </div>
+                    
+                    <div class="slide slide3">
+                        <div class="slide-bg slide-bg-desktop" style="background-image: url('img/slide3.jpg');"></div>
+                        <div class="slide-bg slide-bg-mobile" style="background-image: url('img/slide3-mobile.jpg');"></div>
+                        <div class="slide-content slide-content--left-bottom">
+                            <h2 class="slide-title">Акции</h2>
+                            <p class="slide-text">Скидки до 30% на коллекционные издания. Успейте!</p>
+                            <a href="#promo-sales" class="slide-btn">К АКЦИЯМ</a>
+                        </div>
                     </div>
                 </div>
-
-                <div class="promo-card promo-wide">
-                    <div class="card-image">
-                        <span class="badge badge-new">НОВИНКА</span>
-                        <img src="iceman-cover.JPG" alt="Drake — ICEMAN">
-                    </div>
-                    <div class="card-content">
-                        <h3>ICEMAN</h3>
-                        <p class="product-artist-mini">Drake</p>
-                        <div class="price"><span class="new-price">4 790 ₽</span></div>
-                        <a href="iceman.html" class="card-btn">ПОДРОБНЕЕ →</a>
-                    </div>
+                
+                <div class="main-slider-arrows">
+                    <label for="slide1" class="main-arrow main-arrow-left"></label>
+                    <label for="slide2" class="main-arrow main-arrow-right"></label>
+                    <label for="slide2" class="main-arrow main-arrow-left"></label>
+                    <label for="slide3" class="main-arrow main-arrow-right"></label>
+                    <label for="slide3" class="main-arrow main-arrow-left"></label>
+                    <label for="slide1" class="main-arrow main-arrow-right"></label>
                 </div>
+            </div>
+        </section>
 
-                <div class="promo-card">
-                    <div class="card-image">
-                        <span class="badge badge-new">НОВИНКА</span>
-                        <img src="dont-be-dumb-cover.JPG" alt="A$AP Rocky — Don't Be Dumb">
+        <!-- НОВЫЙ БЛОК: ТЕКСТ О МАГАЗИНЕ -->
+        <section class="about-store-section">
+            <div class="about-store-container">
+                <h2 class="about-store-title">Добро пожаловать в MELODY</h2>
+                <div class="about-store-content">
+                    <p>MELODY — это не просто магазин виниловых пластинок. Это место, где оживает магия аналогового звука, где каждый альбом рассказывает свою историю, а каждая пластинка становится частью вашей личной коллекции. Мы создали этот проект для тех, кто понимает разницу между цифровым потоком битов и теплым дыханием иглы, скользящей по виниловой дорожке.</p>
+                    
+                    <p>Наша философия проста: музыка должна быть осязаемой. В эпоху стриминговых сервисов и бесконечных плейлистов мы возвращаем ритуал прослушивания — тот самый момент, когда вы аккуратно достаете пластинку из конверта, рассматриваете обложку, читаете благодарности музыкантам и настраиваете проигрыватель. Это не просто воспроизведение звука, это медитация, это связь с искусством на глубоком уровне.</p>
+                    
+                    <h3>Что мы предлагаем</h3>
+                    <p>В нашем каталоге вы найдете тщательно отобранную коллекцию виниловых изданий — от классических альбомов, определивших звучание целых десятилетий, до свежих релизов современных артистов. Мы работаем только с проверенными поставщиками и гарантируем подлинность каждого экземпляра.</p>
+                    
+                    <p>Ассортимент магазина включает:</p>
+                    <ul>
+                        <li>Новые релизы — свежие альбомы, которые только что увидели свет</li>
+                        <li>Переиздания классики — легендарные пластинки в улучшенном качестве</li>
+                        <li>Лимитированные коллекции — эксклюзивные издания для настоящих коллекционеров</li>
+                        <li>Б/у винил в отличном состоянии — редкие находки по доступным ценам</li>
+                    </ul>
+                    
+                    <p>Каждый альбом проходит проверку качества перед отправкой. Мы понимаем, насколько важна для коллекционера сохранность пластинки, поэтому уделяем особое внимание упаковке и доставке.</p>
+                    
+                    <h3>Почему выбирают MELODY</h3>
+                    <p>Первое — это кураторский подход. Мы не стремимся заполнить полки всем подряд. Каждый релиз в нашем каталоге прошел через руки людей, которые действительно любят музыку и понимают, что стоит внимания. Здесь нет случайных записей — только то, что заслуживает места на вашей полке и в вашем сердце.</p>
+                    
+                    <p>Второе — это экспертиза. Наша команда состоит из меломанов с многолетним опытом коллекционирования. Мы знаем особенности разных прессов, понимаем разницу между оригинальными изданиями и ремастерами, можем подсказать, какая версия альбома подойдет именно вам.</p>
+                    
+                    <p>Третье — это сообщество. MELODY — это не только магазин, но и место встречи единомышленников. Мы проводим мероприятия, делимся новостями музыкального мира, помогаем новичкам сделать первые шаги в мире винила.</p>
+                    
+                    <h3>Услуги для коллекционеров</h3>
+                    <p>Помимо продажи пластинок, мы предлагаем ряд дополнительных услуг:</p>
+                    
+                    <p><strong>Оценка коллекции</strong> — если у вас есть виниловая коллекция и вы хотите понять ее стоимость или получить рекомендации по уходу, наши специалисты готовы помочь.</p>
+                    
+                    <p><strong>Поиск редких изданий</strong> — не нашли нужный альбом в каталоге? Мы возьмемся за поиск и свяжемся с вами, как только найдем желаемую пластинку.</p>
+                    
+                    <p><strong>Программа обмена</strong> — любой старый CD или пластинка, которые вам больше не нужны, могут стать скидкой 15% на новый альбом. Это отличный способ обновить коллекцию и дать вторую жизнь старым записям.</p>
+                    
+                    <p><strong>Подарочные сертификаты</strong> — идеальный подарок для меломана. Сертификат можно использовать на любую покупку в нашем магазине.</p>
+                    
+                    <h3>Доставка и оплата</h3>
+                    <p>Мы доставляем заказы по всей России. Для Москвы и Санкт-Петербурга доступна курьерская доставка в день заказа. По регионам работаем через проверенные транспортные компании с надежной упаковкой, защищающей пластинки от повреждений.</p>
+                    
+                    <p>Оплата возможна наличными при получении, банковской картой онлайн или через электронные платежные системы. Для постоянных клиентов действует система лояльности с накопительными бонусами.</p>
+                    
+                    <h3>Присоединяйтесь к MELODY</h3>
+                    <p>Если вы только начинаете собирать виниловую коллекцию или уже являетесь опытным коллекционером, если цените качество звука и красоту физических носителей, если хотите окружить себя музыкой, которая трогает до глубины души — добро пожаловать в MELODY.</p>
+                    
+                    <p>Листайте каталог, открывайте для себя новые альбомы, возвращайтесь к любимой классике. Пусть каждая пластинка станет частью вашей истории, а каждая мелодия — саундтреком к лучшим моментам жизни.</p>
+                    
+                    <p><strong>MELODY — ваш проводник в мир винила и настоящей музыки.</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Новинки -->
+        <section class="home-sections" id="novelties">
+            <div class="section-block">
+                <div class="block-header">
+                    <h2 class="block-title">НОВИНКИ</h2>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge badge-new">НОВИНКА</span>
+                            <img src="img/arirang.jpg" alt="ARIRANG">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-artist-mini">BTS</div>
+                            <div class="product-name">ARIRANG</div>
+                            <div class="product-price">5 490 ₽</div>
+                            <a href="arirang.html" class="card-btn">ПОДРОБНЕЕ →</a>
+                        </div>
                     </div>
-                    <div class="card-content">
-                        <h3>Don't Be Dumb</h3>
-                        <p class="product-artist-mini">A$AP Rocky</p>
-                        <div class="price"><span class="new-price">3 990 ₽</span></div>
-                        <a href="dont-be-dumb.html" class="card-btn">ПОДРОБНЕЕ →</a>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge badge-new">НОВИНКА</span>
+                            <img src="img/iceman.jpg" alt="ICEMAN">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-artist-mini">Drake</div>
+                            <div class="product-name">ICEMAN</div>
+                            <div class="product-price">4 790 ₽</div>
+                            <a href="iceman.html" class="card-btn">ПОДРОБНЕЕ →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge badge-new">НОВИНКА</span>
+                            <img src="img/dont-be-dumb.jpg" alt="Don't Be Dumb">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-artist-mini">A$AP Rocky</div>
+                            <div class="product-name">Don't Be Dumb</div>
+                            <div class="product-price">3 990 ₽</div>
+                            <a href="dont-be-dumb.html" class="card-btn">ПОДРОБНЕЕ →</a>
+                        </div>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <section class="section-block section-promo" id="promo-sales">
-        <h2 class="block-title-sale">Акции</h2>
-        <span class="badge badge-promo">Виниловая коллекция</span>
-        <p class="promo-subtitle">Лимитированные издания альбомов со скидкой <i>30%</i> до конца месяца</p>
+        <!-- Акции -->
+        <section class="home-sections" id="promo-sales">
+            <div class="section-block">
+                <div class="promo-container">
+                    <h2 class="section-title">Акции</h2>
+                    <div class="promo-grid">
+                        <div class="promo-card promo-wide">
+                            <div class="card-image">
+                                <img src="img/vinyl-collection.jpg" alt="Виниловая коллекция">
+                            </div>
+                            <div class="card-content">
+                                <span class="badge-promo">-30%</span>
+                                <h3>Виниловая коллекция</h3>
+                                <p>Лимитированные издания альбомов со скидкой 30% до конца месяца</p>
+                            </div>
+                        </div>
+                        
+                        <div class="promo-card">
+                            <div class="card-image">
+                                <img src="img/gift-vinyl.jpg" alt="Пластинка в подарок">
+                            </div>
+                            <div class="card-content">
+                                <span class="badge-promo">🎁</span>
+                                <h3>Пластинка в подарок</h3>
+                                <p>При заказе от 5000₽ вы получаете случайный альбом в подарок.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="promo-card">
+                            <div class="card-image">
+                                <img src="img/exchange.jpg" alt="Обмен">
+                            </div>
+                            <div class="card-content">
+                                <span class="badge-promo">-15%</span>
+                                <h3>Обмен шума на тишину</h3>
+                                <p>Любой старый CD или пластинка = скидка 15% на новый альбом.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="text-align: center; margin-top: 40px;">
+                        <a href="catalog.html" class="promo-button">Перейти в каталог →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-        <span class="badge badge-promo">Пластинка в подарок</span>
-        <p class="promo-subtitle">При заказе от <i>5000₽</i> вы получаете случайный альбом в подарок.</p>
+        <!-- Популярное -->
+        <section class="home-sections" id="popular">
+            <div class="section-block">
+                <div class="block-header">
+                    <h2 class="block-title">Популярное</h2>
+                </div>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge badge-hit">ХИТ</span>
+                            <img src="img/blonde.jpg" alt="Blonde">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-artist-mini">Frank Ocean</div>
+                            <div class="product-name">Blonde</div>
+                            <div class="product-price">6 990 ₽</div>
+                            <a href="blonde.html" class="card-btn">Подробнее →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge badge-hit">ХИТ</span>
+                            <img src="img/brat.jpg" alt="BRAT">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-artist-mini">Charli XCX</div>
+                            <div class="product-name">BRAT</div>
+                            <div class="product-price">3 490 ₽</div>
+                            <a href="brat.html" class="card-btn">Подробнее →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge badge-hit">ХИТ</span>
+                            <img src="img/sos.jpg" alt="SOS">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-artist-mini">SZA</div>
+                            <div class="product-name">SOS</div>
+                            <div class="product-price">4 490 ₽</div>
+                            <a href="sos.html" class="card-btn">Подробнее →</a>
+                        </div>
+                    </div>
+                    
+                    <div class="product-card">
+                        <div class="product-image">
+                            <span class="badge badge-hit">ХИТ</span>
+                            <img src="img/starboy.jpg" alt="Starboy">
+                        </div>
+                        <div class="product-info">
+                            <div class="product-artist-mini">The Weeknd</div>
+                            <div class="product-name">Starboy</div>
+                            <div class="product-price">4 290 ₽</div>
+                            <a href="starboy.html" class="card-btn">Подробнее →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-        <span class="badge badge-promo">Обмен шума на тишину</span>
-        <p class="promo-subtitle">Любой старый CD или пластинка = скидка <i>15%</i> на новый альбом.</p>
-        <a href="catalog.html" class="promo-button">Перейти в каталог →</a>
-    </section>
-
-    <section class="section-block section-popular" id="popular">
-        <div class="block-header">
-            <h2 class="block-title">Популярное</h2>
-        </div>
-        <div class="products-grid">
-            <article class="product-card">
-                <div class="product-image">
-                    <span class="badge badge-hit">ХИТ</span>
-                    <img src="blonde-cover.JPG" alt="Frank Ocean — Blonde" style="width:100%; height:100%; object-fit:cover;">
+    <footer class="site-footer">
+        <div class="footer-container">
+            <div class="footer-col brand">
+                <a href="index.html" class="footer-logo">MELODY</a>
+                <p class="footer-tagline">Ваш проводник в мир винила и музыки. Качественные пластинки, редкие издания и уникальные коллекции.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>НАВИГАЦИЯ</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contacts">
+                <h4>СВЯЗАТЬСЯ С НАМИ</h4>
+                <p>г. Миасс, ул. Мелодичная, 118</p>
+                <p>+7 (937) 162-49-60</p>
+                <p>info@melody-shop.ru</p>
+                <div class="social-links">
+                    <a href="#" class="social-btn">VK</a>
+                    <a href="#" class="social-btn">MAX</a>
+                    <a href="#" class="social-btn">OK</a>
                 </div>
-                <div class="product-info">
-                    <h3 class="product-name">Blonde</h3>
-                    <p class="product-artist-mini artist-popular">Frank Ocean</p>
-                    <div class="product-price"><span class="new-price">6 990 ₽</span></div>
-                    <a href="blonde.html" class="card-btn">Подробнее →</a>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-image">
-                    <span class="badge badge-hit">ХИТ</span>
-                    <img src="brat-cover.JPG" alt="Charli XCX — BRAT" style="width:100%; height:100%; object-fit:cover;">
-                </div>
-                <div class="product-info">
-                    <h3 class="product-name">BRAT</h3>
-                    <p class="product-artist-mini artist-popular">Charli XCX</p>
-                    <div class="product-price"><span class="new-price">3 490 ₽</span></div>
-                    <a href="brat.html" class="card-btn">Подробнее →</a>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-image">
-                    <span class="badge badge-hit">ХИТ</span>
-                    <img src="sos-cover.JPG" alt="SZA — SOS" style="width:100%; height:100%; object-fit:cover;">
-                </div>
-                <div class="product-info">
-                    <h3 class="product-name">SOS</h3>
-                    <p class="product-artist-mini artist-popular">SZA</p>
-                    <div class="product-price"><span class="new-price">4 490 ₽</span></div>
-                    <a href="sos.html" class="card-btn">Подробнее →</a>
-                </div>
-            </article>
-
-            <article class="product-card">
-                <div class="product-image">
-                    <span class="badge badge-hit">ХИТ</span>
-                    <img src="starboy-cover.JPG" alt="The Weeknd — Starboy" style="width:100%; height:100%; object-fit:cover;">
-                </div>
-                <div class="product-info">
-                    <h3 class="product-name">Starboy</h3>
-                    <p class="product-artist-mini artist-popular">The Weeknd</p>
-                    <div class="product-price"><span class="new-price">4 290 ₽</span></div>
-                    <a href="starboy.html" class="card-btn">Подробнее →</a>
-                </div>
-            </article>
-        </div>
-    </section>
-</section>
-
-<footer class="site-footer">
-    <div class="footer-container">
-        <div class="footer-col brand">
-            <a href="index.html" class="footer-logo">MELODY</a>
-            <p class="footer-tagline">Ваш проводник в мир винила и музыки. Качественные пластинки, редкие издания и уникальные коллекции.</p>
-        </div>
-        <div class="footer-col nav">
-            <h4>НАВИГАЦИЯ</h4>
-            <ul>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="catalog.html">Каталог</a></li>
-                <li><a href="about.html">О нас</a></li>
-                <li><a href="contacts.html">Контакты</a></li>
-            </ul>
-        </div>
-        <div class="footer-col contacts">
-            <h4>СВЯЗАТЬСЯ С НАМИ</h4>
-            <p>г. Миасс, ул. Мелодичная, 118</p>
-            <p>+7 (937) 162-49-60</p>
-            <p>info@melody-shop.ru</p>
-            <div class="social-links">
-                <a href="#" class="social-btn">VK</a>
-                <a href="#" class="social-btn">MAX</a>
-                <a href="#" class="social-btn">OK</a>
             </div>
         </div>
-    </div>
-    <div class="footer-copyright"><p>© 2026 MELODY. Все права защищены.</p></div>
-</footer>
+        
+        <div class="footer-copyright">
+            © 2026 MELODY. Все права защищены.
+        </div>
+    </footer>
 
-<a href="#" class="scroll-top"><span class="scroll-top-arrow">↑</span></a>
+    <a href="#" class="scroll-top">
+        <span class="scroll-top-arrow">↑</span>
+    </a>
 </body>
 </html>

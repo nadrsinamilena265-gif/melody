@@ -5,199 +5,127 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>О нас | MELODY</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="img/icon.PNG">
+    <meta name="description" content="MELODY — магазин виниловых пластинок в Миассе с 2020 года. 
+    Мы предлагаем только оригинальные виниловые пластинки от мировых лейблов. 
+    Гарантия подлинности, профессиональная упаковка и быстрая доставка по всей России. Узнайте больше о нашей команде и миссии.">
 </head>
 <body>
-    <header class="header">
-        <div class="header-container">
-            <a href="index.html" class="logo-font">melody</a>
-            <nav class="nav desktop-nav">
-                <ul class="navigation">
-                    <li><a href="index.html" class="nav_link">ГЛАВНАЯ</a></li>
-                    <li><a href="catalog.html" class="nav_link">КАТАЛОГ</a></li>
-                    <li><a href="about.html" class="nav_link">О НАС</a></li>
-                    <li><a href="contacts.html" class="nav_link">КОНТАКТЫ</a></li>
-                </ul>
-            </nav>
-            <div class="header-actions">
-                <a href="cart.html" class="nav_link">КОРЗИНА </a><a href="cart.html" class="cart-badge">2</a>
+
+<!-- ШАПКА (скопируйте из index.html) -->
+<header class="header">
+    <div class="header-container">
+        <div class="logo"><a href="index.html" class="logo-font">melody</a></div>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-btn"><span></span><span></span><span></span></label>
+        <nav class="mobile-nav">
+            <div class="mobile-nav-inner">
+                <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+                <a href="catalog.html" class="nav_link">КАТАЛОГ</a>
+                <a href="about.html" class="nav_link">О НАС</a>
+                <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+                <a href="cart.html" class="nav_link cart-link-mobile">КОРЗИНА <span class="cart-badge-mobile">2</span></a>
                 <a href="login.html" class="nav_link">ВХОД</a>
             </div>
-            <input type="checkbox" id="menu-toggle" class="menu-toggle">
-            <label for="menu-toggle" class="menu-btn">
-                <span></span>
-                <span></span>
-                <span></span>
-            </label>
-            <nav class="mobile-nav">
-                <div class="mobile-nav-inner">
-                    <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
-                    <a href="catalog.html" class="nav_link">КАТАЛОГ</a>
-                    <a href="about.html" class="nav_link">О НАС</a>
-                    <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
-                    <a href="cart.html" class="nav_link">КОРЗИНА <span class="cart-badge-mobile">2</span></a>
-                    <a href="login.html" class="nav_link">ВХОД</a>
-                </div>
-            </nav>
-        </div>
-    </header>
+        </nav>
+        <nav class="desktop-nav">
+            <a href="index.html" class="nav_link">ГЛАВНАЯ</a>
+            <a href="catalog.html" class="nav_link">КАТАЛОГ</a>
+            <a href="about.html" class="nav_link">О НАС</a>
+            <a href="contacts.html" class="nav_link">КОНТАКТЫ</a>
+            <a href="cart.html" class="nav_link cart-link">КОРЗИНА <span class="cart-badge">2</span></a>
+            <a href="login.html" class="nav_link">ВХОД</a>
+        </nav>
+    </div>
+</header>
 
-    <main>
-        <!-- Заголовок страницы -->
-        <section class="about-title-minimal">
-            <div class="minimal-container">
-                <span class="minimal-badge">История бренда</span>
-                <h1 class="minimal-title">MELODY</h1>
-                <div class="minimal-line"></div>
-                <p class="minimal-subtitle">Магазин, где винил снова стал ритуалом</p>
-            </div>
-        </section>
+<section class="about-title-minimal">
+  <div class="minimal-container">
+    <span class="minimal-badge">История бренда</span>
+    <h1 class="minimal-title">MELODY</h1>
+    <div class="minimal-line"></div>
+    <p class="minimal-subtitle">Магазин, где винил снова стал ритуалом</p>
+  </div>
+</section>
 
-        <!-- Герой секция -->
-        <section class="about-hero">
-            <div class="hero-container">
-                <div class="hero-content">
-                    <h2 class="hero-title-girl">БОЛЬШЕ, ЧЕМ ПРОСТО ЗВУК</h2>
-                    <p class="hero-desc">Вы помните, как впервые взяли в руки любимый альбом? 
+<section class="about-hero">
+  <div class="hero-container">
+    <div class="hero-content">
+      <h2 class="hero-title-girl">БОЛЬШЕ, ЧЕМ ПРОСТО ЗВУК</h2>
+      <p class="hero-desc">Вы помните, как впервые взяли в руки любимый альбом? 
 Рассматривали обложку, читали благодарности, 
 вставляли диск в проигрыватель? Мы — да.
-
 MELODY родился из ностальгии по настоящему музыкальному ритуалу. 
 Здесь вы не найдёте случайных записей. Только то, что заслуживает места 
 на вашей полке и в вашем сердце. CD или винил — неважно. Важно, чтобы звук трогал.</p>
-                </div>
-                <div class="hero-visual">
-                    <div class="hero-img-wrapper">
-                        <img src="img/about-hero.jpg" alt="MELODY" class="hero-girl-img">
-                    </div>
-                </div>
-            </div>
-        </section>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-img-wrapper">
+      <img src="hero-main.png" alt="Девушка слушает музыку" class="hero-girl-img">
+    </div>
+  </div>
+</section>
 
-        <!-- НОВЫЙ БЛОК: ПОДРОБНЫЙ ТЕКСТ -->
-        <section class="about-content-section">
-            <div class="about-content-container">
-                <h2 class="about-content-title">История MELODY: как ностальгия стала делом жизни</h2>
-                
-                <div class="about-content-block">
-                    <p>Все началось с простого воспоминания. Один из основателей проекта вспоминает, как в подростковом возрасте впервые купил виниловую пластинку. Это был альбом, который он слушал месяцами, не снимая с проигрывателя. Он помнит запах старого конверта, текстуру винила под пальцами, тот особенный щелчок, когда игла касается дорожки. Именно тогда он понял: музыка может быть не просто звуком, а физическим переживанием.</p>
-                    
-                    <p>Прошли годы, появились стриминговые сервисы, миллионы треков стали доступны в одно касание. Но что-то важное было потеряно. Музыка стала фоновой, мимолетной, одноразовой. Альбомы больше не рассматривали, тексты не читали, обложки не коллекционировали.</p>
-                    
-                    <p>MELODY родился из желания вернуть эту утраченную связь. Мы верим, что музыка заслуживает большего, чем быть просто файлом в плейлисте. Она заслуживает быть осязаемой, видимой, частью вашей жизни в самом буквальном смысле.</p>
-                </div>
+<section class="about-project-block">
+  <div class="project-wrapper">
+    <div class="project-side project-side--left">
+      <h3 class="project-side-title">О КОМПАНИИ</h3>
+      <p class="project-side-text">
+        Мы специализируемся на виниловых пластинках, помогая коллекционерам и меломанам находить редкие и ценные издания. Наш магазин — это curated подборка музыки, где каждый релиз имеет свою уникальную историю и ценность.
+      </p>
+    </div>
 
-                <div class="about-content-block">
-                    <h3>Наша миссия</h3>
-                    <p>Мы хотим познакомить людей с культурой винила — не как с архаичным пережитком прошлого, а как с живым, развивающимся способом взаимодействия с музыкой. Винил переживает ренессанс не случайно: в мире, где все становится цифровым и неуловимым, люди тянутся к тому, что можно потрогать, что имеет вес и форму.</p>
-                    
-                    <p>Наша миссия — создать пространство, где каждый может найти свою музыку. Не ту, что навязана алгоритмами, а ту, что откликается в сердце. Мы помогаем коллекционерам находить редкие издания, новичкам — делать первые шаги, опытным меломанам — открывать новые грани знакомых альбомов.</p>
-                </div>
+    <div class="project-center">
+      <div class="project-circle">
+        <h2 class="project-circle-title">О ПРОЕКТЕ</h2>
+        <p class="project-circle-text">
+          MELODY — это не просто магазин. Это место встречи тех, кто слышит разницу между потоком битов и дыханием аналоговой записи.
+        </p>
+      </div>
+      <img src="headphones.PNG" alt="Виниловые наушники" class="project-headphones">
+    </div>
 
-                <div class="about-content-block">
-                    <h3>Ценности проекта</h3>
-                    
-                    <p><strong>Качество превыше всего.</strong> Мы не продаем то, во что не верим сами. Каждый альбом в нашем каталоге — это личный выбор людей, которые живут музыкой. Мы тщательно проверяем качество пресса, состояние пластинок, надежность упаковки.</p>
-                    
-                    <p><strong>Честность и прозрачность.</strong> Мы открыто говорим о состоянии каждого экземпляра, особенно когда речь идет о б/у виниле. Никаких скрытых дефектов, никаких неприятных сюрпризов при получении. Если пластинка имеет недостатки, вы узнаете об этом до покупки.</p>
-                    
-                    <p><strong>Уважение к музыке и коллекционерам.</strong> Мы понимаем, что для многих винил — это не просто хобби, а образ жизни, часть идентичности. Поэтому относимся к каждому заказу с максимальной ответственностью.</p>
-                    
-                    <p><strong>Сообщество важнее продаж.</strong> Мы не просто продаем пластинки — мы строим сообщество людей, объединенных любовью к музыке. Делимся знаниями, помогаем советом, организуем встречи.</p>
-                </div>
+    <div class="project-side project-side--right">
+      <h3 class="project-side-title">О ЦЕЛИ ПРОЕКТА</h3>
+      <p class="project-side-text">
+        Наша цель — познакомить людей с культурой винила, вернуть магию ритуала прослушивания музыки и создать уютное, вдохновляющее пространство для настоящих ценителей звука.
+      </p>
+    </div>
+  </div>
+</section>
 
-                <div class="about-content-block">
-                    <h3>Наша команда</h3>
-                    <p>MELODY — это команда энтузиастов, для которых винил — не работа, а призвание. В нас есть коллекционеры с двадцатилетним стажем, меломаны, объездившие полмира в поисках редких прессов, музыканты, понимающие звук изнутри, и просто люди, которые не представляют жизни без музыки.</p>
-                    
-                    <p>Мы постоянно учимся, следим за новинками индустрии, посещаем профильные выставки и мероприятия. Этот опыт мы передаем вам — через консультации, рекомендации, подробные описания альбомов.</p>
-                </div>
-
-                <div class="about-content-block">
-                    <h3>Подход к работе</h3>
-                    <p>Мы не гонимся за количеством. Наш каталог не самый большой на рынке, но каждый альбом в нем — это осознанный выбор. Мы предпочитаем качество количеству, глубину широте, кураторство массовости.</p>
-                    
-                    <p>Особое внимание мы уделяем упаковке и доставке. Винил — хрупкий носитель, и мы знаем, как важно получить пластинку в идеальном состоянии. Используем специальные конверты, защитные уголки, жесткую упаковку для дальних пересылок.</p>
-                    
-                    <p>Работаем напрямую с лейблами и дистрибьюторами, что позволяет предлагать конкурентные цены и гарантировать подлинность изданий.</p>
-                </div>
-
-                <div class="about-content-block">
-                    <h3>Планы на будущее</h3>
-                    <p>MELODY продолжает развиваться. В планах — расширение ассортимента, запуск программы предзаказов эксклюзивных изданий, проведение офлайн-мероприятий для коллекционеров, создание образовательного контента о культуре винила.</p>
-                    
-                    <p>Мы также планируем открыть физическое пространство — не просто магазин, а место, где можно прийти, послушать пластинки на хорошей аппаратуре, пообщаться с единомышленниками, посетить лекции и встречи с музыкантами.</p>
-                </div>
-
-                <div class="about-content-block">
-                    <h3>Присоединяйтесь</h3>
-                    <p>Если вы разделяете нашу любовь к музыке и веру в то, что винил — это не прошлое, а будущее осознанного потребления музыки, добро пожаловать в MELODY. Вместе мы делаем мир чуть более мелодичным, осязаемым и настоящим.</p>
-                    
-                    <p>Спасибо, что вы с нами. Каждая пластинка, проданная через MELODY, — это маленькая победа над цифровым шумом, шаг к более глубокому пониманию музыки и себя через нее.</p>
-                </div>
-            </div>
-        </section>
-
-        <!-- Существующий блок (сохранён без изменений) -->
-        <section class="about-project-block">
-            <div class="project-wrapper">
-                <div class="project-center">
-                    <div class="project-circle">
-                        <div class="project-circle-title">О ПРОЕКТЕ</div>
-                        <p class="project-circle-text">MELODY — это не просто магазин. Это место встречи тех, кто слышит разницу между потоком битов и дыханием аналоговой записи.</p>
-                    </div>
-                    <img src="img/headphones.png" alt="Headphones" class="project-headphones">
-                </div>
-                
-                <div class="project-side project-side--left">
-                    <h3 class="project-side-title">О КОМПАНИИ</h3>
-                    <p class="project-side-text">Мы специализируемся на виниловых пластинках, помогая коллекционерам и меломанам находить редкие и ценные издания. Наш магазин — это curated подборка музыки, где каждый релиз имеет свою уникальную историю и ценность.</p>
-                </div>
-                
-                <div class="project-side project-side--right">
-                    <h3 class="project-side-title">О ЦЕЛИ ПРОЕКТА</h3>
-                    <p class="project-side-text">Наша цель — познакомить людей с культурой винила, вернуть магию ритуала прослушивания музыки и создать уютное, вдохновляющее пространство для настоящих ценителей звука.</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="footer-container">
-            <div class="footer-col brand">
-                <a href="index.html" class="footer-logo">MELODY</a>
-                <p class="footer-tagline">Ваш проводник в мир винила и музыки.</p>
-            </div>
-            
-            <div class="footer-col">
-                <h4>НАВИГАЦИЯ</h4>
-                <ul>
-                    <li><a href="index.html">Главная</a></li>
-                    <li><a href="catalog.html">Каталог</a></li>
-                    <li><a href="about.html">О нас</a></li>
-                    <li><a href="contacts.html">Контакты</a></li>
-                </ul>
-            </div>
-            
-            <div class="footer-col contacts">
-                <h4>СВЯЗАТЬСЯ С НАМИ</h4>
-                <p>г. Миасс, ул. Мелодичная, 118</p>
-                <p>+7 (937) 162-49-60</p>
-                <p>info@melody-shop.ru</p>
-                <div class="social-links">
-                    <a href="#" class="social-btn">VK</a>
-                    <a href="#" class="social-btn">MAX</a>
-                    <a href="#" class="social-btn">OK</a>
-                </div>
+<!-- ФУТЕР (скопируйте из index.html) -->
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-col brand">
+            <a href="index.html" class="footer-logo">MELODY</a>
+            <p class="footer-tagline">Ваш проводник в мир винила и музыки.</p>
+        </div>
+        <div class="footer-col nav">
+            <h4>НАВИГАЦИЯ</h4>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="about.html">О нас</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+            </ul>
+        </div>
+        <div class="footer-col contacts">
+            <h4>СВЯЗАТЬСЯ С НАМИ</h4>
+            <p>г. Миасс, ул. Мелодичная, 118</p>
+            <p>+7 (937) 162-49-60</p>
+            <p>info@melody-shop.ru</p>
+            <div class="social-links">
+                <a href="#" class="social-btn">VK</a>
+                <a href="#" class="social-btn">MAX</a>
+                <a href="#" class="social-btn">OK</a>
             </div>
         </div>
-        
-        <div class="footer-copyright">
-            © 2026 MELODY. Все права защищены.
-        </div>
-    </footer>
+    </div>
+    <div class="footer-copyright"><p>© 2026 MELODY. Все права защищены.</p></div>
+</footer>
 
-    <a href="#" class="scroll-top">
-        <span class="scroll-top-arrow">↑</span>
-    </a>
+<a href="#" class="scroll-top"><span class="scroll-top-arrow">↑</span></a>
 </body>
 </html>

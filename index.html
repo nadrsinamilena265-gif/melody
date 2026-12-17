@@ -10,6 +10,59 @@
     Купить виниловые пластинки BTS, Frank Ocean, The Weeknd, SZA. 
     Оригинальные и коллекционные издания, хиты и новинки. Закажите винил онлайн с доставкой в Миасс,
     Челябинск и по всей России.">
+    
+    <!-- OpenGraph разметка -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="MELODY — Виниловый магазин">
+    <meta property="og:description" content="Интернет-магазин виниловых пластинок с доставкой по России. Оригинальные и коллекционные издания, хиты и новинки.">
+    <meta property="og:image" content="https://melody-shop.ru/og-image.jpg">
+    <meta property="og:url" content="https://melody-shop.ru/index.html">
+    <meta property="og:site_name" content="MELODY">
+    <meta property="og:locale" content="ru_RU">
+    
+    <!-- Schema.org разметка для WebSite -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "MELODY",
+        "url": "https://melody-shop.ru",
+        "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://melody-shop.ru/search?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+        }
+    }
+    </script>
+    
+    <!-- Schema.org разметка для Organization -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "MELODY",
+        "url": "https://melody-shop.ru",
+        "logo": "https://melody-shop.ru/logo.png",
+        "description": "Интернет-магазин виниловых пластинок",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Мелодичная, 118",
+            "addressLocality": "Миасс",
+            "addressCountry": "RU"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+7-937-162-49-60",
+            "contactType": "customer service",
+            "email": "info@melody-shop.ru",
+            "availableLanguage": "Russian"
+        },
+        "sameAs": [
+            "https://vk.com/melody",
+            "https://ok.ru/melody"
+        ]
+    }
+    </script>
 </head>
 <body>
 
@@ -91,41 +144,59 @@
         <div class="promo-container">
             <h2 class="section-title">НОВИНКИ</h2>
             <div class="promo-grid">
-                <div class="promo-card">
+                <div class="promo-card" itemscope itemtype="https://schema.org/Product">
                     <div class="card-image">
                         <span class="badge badge-new">НОВИНКА</span>
-                        <img src="arirang-cover.JPG" alt="BTS — ARIRANG">
+                        <img src="arirang-cover.JPG" alt="BTS — ARIRANG" itemprop="image">
                     </div>
                     <div class="card-content">
-                        <h3>ARIRANG</h3>
-                        <p class="product-artist-mini">BTS</p>
-                        <div class="price"><span class="new-price">5 490 ₽</span></div>
+                        <h3 itemprop="name">ARIRANG</h3>
+                        <p class="product-artist-mini" itemprop="brand">BTS</p>
+                        <div class="price">
+                            <span class="new-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                <meta itemprop="priceCurrency" content="RUB">
+                                <span itemprop="price" content="5490">5 490 ₽</span>
+                                <link itemprop="availability" href="https://schema.org/InStock">
+                            </span>
+                        </div>
                         <a href="arirang.html" class="card-btn">ПОДРОБНЕЕ →</a>
                     </div>
                 </div>
 
-                <div class="promo-card promo-wide">
+                <div class="promo-card promo-wide" itemscope itemtype="https://schema.org/Product">
                     <div class="card-image">
                         <span class="badge badge-new">НОВИНКА</span>
-                        <img src="iceman-cover.JPG" alt="Drake — ICEMAN">
+                        <img src="iceman-cover.JPG" alt="Drake — ICEMAN" itemprop="image">
                     </div>
                     <div class="card-content">
-                        <h3>ICEMAN</h3>
-                        <p class="product-artist-mini">Drake</p>
-                        <div class="price"><span class="new-price">4 790 ₽</span></div>
+                        <h3 itemprop="name">ICEMAN</h3>
+                        <p class="product-artist-mini" itemprop="brand">Drake</p>
+                        <div class="price">
+                            <span class="new-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                <meta itemprop="priceCurrency" content="RUB">
+                                <span itemprop="price" content="4790">4 790 ₽</span>
+                                <link itemprop="availability" href="https://schema.org/InStock">
+                            </span>
+                        </div>
                         <a href="iceman.html" class="card-btn">ПОДРОБНЕЕ →</a>
                     </div>
                 </div>
 
-                <div class="promo-card">
+                <div class="promo-card" itemscope itemtype="https://schema.org/Product">
                     <div class="card-image">
                         <span class="badge badge-new">НОВИНКА</span>
-                        <img src="dont-be-dumb-cover.JPG" alt="A$AP Rocky — Don't Be Dumb">
+                        <img src="dont-be-dumb-cover.JPG" alt="A$AP Rocky — Don't Be Dumb" itemprop="image">
                     </div>
                     <div class="card-content">
-                        <h3>Don't Be Dumb</h3>
-                        <p class="product-artist-mini">A$AP Rocky</p>
-                        <div class="price"><span class="new-price">3 990 ₽</span></div>
+                        <h3 itemprop="name">Don't Be Dumb</h3>
+                        <p class="product-artist-mini" itemprop="brand">A$AP Rocky</p>
+                        <div class="price">
+                            <span class="new-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                                <meta itemprop="priceCurrency" content="RUB">
+                                <span itemprop="price" content="3990">3 990 ₽</span>
+                                <link itemprop="availability" href="https://schema.org/InStock">
+                            </span>
+                        </div>
                         <a href="dont-be-dumb.html" class="card-btn">ПОДРОБНЕЕ →</a>
                     </div>
                 </div>
@@ -151,54 +222,78 @@
             <h2 class="block-title">Популярное</h2>
         </div>
         <div class="products-grid">
-            <article class="product-card">
+            <article class="product-card" itemscope itemtype="https://schema.org/Product">
                 <div class="product-image">
                     <span class="badge badge-hit">ХИТ</span>
-                    <img src="blonde-cover.JPG" alt="Frank Ocean — Blonde" style="width:100%; height:100%; object-fit:cover;">
+                    <img src="blonde-cover.JPG" alt="Frank Ocean — Blonde" style="width:100%; height:100%; object-fit:cover;" itemprop="image">
                 </div>
                 <div class="product-info">
-                    <h3 class="product-name">Blonde</h3>
-                    <p class="product-artist-mini artist-popular">Frank Ocean</p>
-                    <div class="product-price"><span class="new-price">6 990 ₽</span></div>
+                    <h3 class="product-name" itemprop="name">Blonde</h3>
+                    <p class="product-artist-mini artist-popular" itemprop="brand">Frank Ocean</p>
+                    <div class="product-price">
+                        <span class="new-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                            <meta itemprop="priceCurrency" content="RUB">
+                            <span itemprop="price" content="6990">6 990 ₽</span>
+                            <link itemprop="availability" href="https://schema.org/InStock">
+                        </span>
+                    </div>
                     <a href="blonde.html" class="card-btn">Подробнее →</a>
                 </div>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" itemscope itemtype="https://schema.org/Product">
                 <div class="product-image">
                     <span class="badge badge-hit">ХИТ</span>
-                    <img src="brat-cover.JPG" alt="Charli XCX — BRAT" style="width:100%; height:100%; object-fit:cover;">
+                    <img src="brat-cover.JPG" alt="Charli XCX — BRAT" style="width:100%; height:100%; object-fit:cover;" itemprop="image">
                 </div>
                 <div class="product-info">
-                    <h3 class="product-name">BRAT</h3>
-                    <p class="product-artist-mini artist-popular">Charli XCX</p>
-                    <div class="product-price"><span class="new-price">3 490 ₽</span></div>
+                    <h3 class="product-name" itemprop="name">BRAT</h3>
+                    <p class="product-artist-mini artist-popular" itemprop="brand">Charli XCX</p>
+                    <div class="product-price">
+                        <span class="new-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                            <meta itemprop="priceCurrency" content="RUB">
+                            <span itemprop="price" content="3490">3 490 ₽</span>
+                            <link itemprop="availability" href="https://schema.org/InStock">
+                        </span>
+                    </div>
                     <a href="brat.html" class="card-btn">Подробнее →</a>
                 </div>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" itemscope itemtype="https://schema.org/Product">
                 <div class="product-image">
                     <span class="badge badge-hit">ХИТ</span>
-                    <img src="sos-cover.JPG" alt="SZA — SOS" style="width:100%; height:100%; object-fit:cover;">
+                    <img src="sos-cover.JPG" alt="SZA — SOS" style="width:100%; height:100%; object-fit:cover;" itemprop="image">
                 </div>
                 <div class="product-info">
-                    <h3 class="product-name">SOS</h3>
-                    <p class="product-artist-mini artist-popular">SZA</p>
-                    <div class="product-price"><span class="new-price">4 490 ₽</span></div>
+                    <h3 class="product-name" itemprop="name">SOS</h3>
+                    <p class="product-artist-mini artist-popular" itemprop="brand">SZA</p>
+                    <div class="product-price">
+                        <span class="new-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                            <meta itemprop="priceCurrency" content="RUB">
+                            <span itemprop="price" content="4490">4 490 ₽</span>
+                            <link itemprop="availability" href="https://schema.org/InStock">
+                        </span>
+                    </div>
                     <a href="sos.html" class="card-btn">Подробнее →</a>
                 </div>
             </article>
 
-            <article class="product-card">
+            <article class="product-card" itemscope itemtype="https://schema.org/Product">
                 <div class="product-image">
                     <span class="badge badge-hit">ХИТ</span>
-                    <img src="starboy-cover.JPG" alt="The Weeknd — Starboy" style="width:100%; height:100%; object-fit:cover;">
+                    <img src="starboy-cover.JPG" alt="The Weeknd — Starboy" style="width:100%; height:100%; object-fit:cover;" itemprop="image">
                 </div>
                 <div class="product-info">
-                    <h3 class="product-name">Starboy</h3>
-                    <p class="product-artist-mini artist-popular">The Weeknd</p>
-                    <div class="product-price"><span class="new-price">4 290 ₽</span></div>
+                    <h3 class="product-name" itemprop="name">Starboy</h3>
+                    <p class="product-artist-mini artist-popular" itemprop="brand">The Weeknd</p>
+                    <div class="product-price">
+                        <span class="new-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                            <meta itemprop="priceCurrency" content="RUB">
+                            <span itemprop="price" content="4290">4 290 ₽</span>
+                            <link itemprop="availability" href="https://schema.org/InStock">
+                        </span>
+                    </div>
                     <a href="starboy.html" class="card-btn">Подробнее →</a>
                 </div>
             </article>

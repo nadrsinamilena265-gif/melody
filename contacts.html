@@ -9,10 +9,54 @@
     <meta name="description" content="Контакты магазина MELODY в Миассе. 
         Связаться с нами: +7 (937) 162-49-60, info@melody-shop.ru. 
         Доставка виниловых пластинок по России. Заходите в наш офлайн-магазин или пишите в соцсети VK, MAX, OK.">
+    
+    <!-- Open Graph разметка для соцсетей и мессенджеров -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Контакты | MELODY">
+    <meta property="og:description" content="Контакты магазина виниловых пластинок MELODY в Миассе. Адрес, телефон, график работы и форма обратной связи.">
+    <meta property="og:image" content="https://melody-shop.ru/img/icon.PNG">
+    <meta property="og:url" content="https://melody-shop.ru/contacts.html">
+    <meta property="og:site_name" content="MELODY">
+    <meta property="og:locale" content="ru_RU">
+
+    <!-- Schema.org JSON-LD разметка для локального бизнеса (MusicStore) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MusicStore",
+        "name": "MELODY",
+        "image": "https://melody-shop.ru/img/icon.PNG",
+        "url": "https://melody-shop.ru",
+        "telephone": "+7-937-162-49-60",
+        "email": "info@melody-shop.ru",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Мелодичная, 118",
+            "addressLocality": "Миасс",
+            "addressRegion": "Челябинская область",
+            "addressCountry": "RU"
+        },
+        "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+                "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"
+            ],
+            "opens": "09:00",
+            "closes": "21:00"
+        },
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+7-937-162-49-60",
+            "contactType": "customer service",
+            "email": "info@melody-shop.ru",
+            "availableLanguage": "Russian"
+        }
+    }
+    </script>
 </head>
 <body>
 
-<!-- ШАПКА (скопируйте из index.html) -->
+<!-- ШАПКА -->
 <header class="header">
     <div class="header-container">
         <div class="logo"><a href="index.html" class="logo-font">melody</a></div>
@@ -63,20 +107,31 @@
             <div class="contact-block glass-card">
                 <h3>Мы в соцсетях</h3>
                 <div class="social-links-centered">
-                    <a href="#" class="social-btn">VK</a>
-                    <a href="#" class="social-btn">MAX</a>
-                    <a href="#" class="social-btn">OK</a>
+                    <a href="#" class="social-btn" aria-label="Мы ВКонтакте">VK</a>
+                    <a href="#" class="social-btn" aria-label="Мы в MAX">MAX</a>
+                    <a href="#" class="social-btn" aria-label="Мы в Одноклассниках">OK</a>
                 </div>
             </div>
 
-            <!-- Блок 3: Адрес и карта -->
-            <div class="contact-block glass-card">
+            <!-- Блок 3: Адрес и карта (с HTML-микроразметкой) -->
+            <div class="contact-block glass-card" itemscope itemtype="https://schema.org/MusicStore">
+                <meta itemprop="name" content="MELODY">
                 <h3>Как нас найти</h3>
                 <div class="address-info">
-                    <p>г. Миасс, ул. Мелодичная, 118</p>
-                    <p>График работы: 09:00 - 21:00, без выходных и перерывов</p>
-                    <p><a href="tel:+79371624960">+7 (937) 162-49-60</a></p>
-                    <p><a href="mailto:info@melody-shop.ru">info@melody-shop.ru</a></p>
+                    <p itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                        <span itemprop="addressLocality">г. Миасс</span>, 
+                        <span itemprop="streetAddress">ул. Мелодичная, 118</span>
+                    </p>
+                    <p>
+                        График работы: 
+                        <time itemprop="openingHours" content="Mo-Su 09:00-21:00">09:00 - 21:00, без выходных и перерывов</time>
+                    </p>
+                    <p>
+                        <a href="tel:+79371624960" itemprop="telephone">+7 (937) 162-49-60</a>
+                    </p>
+                    <p>
+                        <a href="mailto:info@melody-shop.ru" itemprop="email">info@melody-shop.ru</a>
+                    </p>
                 </div>
                 <div class="map-container">
                     <iframe
@@ -84,7 +139,8 @@
                         class="map-iframe"
                         allowfullscreen="true"
                         loading="lazy"
-                        referrerpolicy="no-referrer-when-downgrade">
+                        referrerpolicy="no-referrer-when-downgrade"
+                        title="Карта расположения магазина MELODY">
                     </iframe>
                 </div>
             </div>
@@ -93,7 +149,7 @@
 
 </main>
 
-<!-- ФУТЕР (скопируйте из index.html) -->
+<!-- ФУТЕР -->
 <footer class="site-footer">
     <div class="footer-container">
         <div class="footer-col brand">

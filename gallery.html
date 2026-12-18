@@ -5,6 +5,106 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Галерея | MELODY</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .gallery-page {
+            padding: 60px 20px;
+            background: #0a0a0a;
+            min-height: 100vh;
+        }
+
+        .gallery-page .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .page-title {
+            font-size: 2.5rem;
+            color: #fff;
+            text-align: center;
+            margin-bottom: 15px;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .gallery-description {
+            text-align: center;
+            color: #888;
+            font-size: 1.1rem;
+            margin-bottom: 50px;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 30px;
+            justify-items: center;
+        }
+
+        .gallery-item {
+            width: 100%;
+            max-width: 240px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .gallery-item a {
+            display: block;
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+            transition: transform 0.3s ease, filter 0.3s ease;
+            display: block;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+            filter: brightness(1.1);
+        }
+
+        .gallery-item figcaption {
+            margin-top: 12px;
+            color: #fff;
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 768px) {
+            .gallery-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+            }
+
+            .gallery-item img {
+                height: 180px;
+            }
+
+            .page-title {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .gallery-item img {
+                height: 280px;
+            }
+        }
+    </style>
 </head>
 <body>
 
@@ -28,7 +128,19 @@
         
         <div class="gallery-grid">
             
-            <!-- 1. BTS — ARIRANG -->
+            <!-- 1. Arctic Monkeys — AM -->
+            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="am-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Альбом AM Arctic Monkeys эталон рока 2010-х на виниле">
+                    <img src="am-cover.JPG" 
+                         alt="Виниловая пластинка Arctic Monkeys AM рок альбом" 
+                         itemprop="contentUrl"
+                         loading="lazy">
+                </a>
+                <figcaption itemprop="caption">Arctic Monkeys — AM</figcaption>
+            </figure>
+
+            <!-- 2. BTS — ARIRANG -->
             <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
                 <a href="arirang-cover.JPG" target="_blank" rel="noopener noreferrer"
                    title="Лимитированное издание альбома Arirang группы BTS на цветном виниле 2026 года">
@@ -37,19 +149,7 @@
                          itemprop="contentUrl"
                          loading="lazy">
                 </a>
-                <figcaption itemprop="caption">BTS — ARIRANG (2026)</figcaption>
-            </figure>
-
-            <!-- 2. Charli XCX — BRAT -->
-            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="brat-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Лимитированное зеленое издание альбома BRAT Чарли XCX 2024 года">
-                    <img src="brat-cover.JPG" 
-                         alt="Винил Charli XCX Brat танцевальный электронный альбом" 
-                         itemprop="contentUrl"
-                         loading="lazy">
-                </a>
-                <figcaption itemprop="caption">Charli XCX — BRAT (2024)</figcaption>
+                <figcaption itemprop="caption">BTS — ARIRANG</figcaption>
             </figure>
 
             <!-- 3. Frank Ocean — Blonde -->
@@ -61,31 +161,31 @@
                          itemprop="contentUrl"
                          loading="lazy">
                 </a>
-                <figcaption itemprop="caption">Frank Ocean — Blonde (2016)</figcaption>
+                <figcaption itemprop="caption">Frank Ocean — Blonde</figcaption>
             </figure>
 
-            <!-- 4. Arctic Monkeys — AM -->
+            <!-- 4. Charli XCX — BRAT -->
             <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="am-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Альбом AM Arctic Monkeys эталон рока 2010-х на виниле">
-                    <img src="am-cover.JPG" 
-                         alt="Виниловая пластинка Arctic Monkeys AM рок альбом" 
+                <a href="brat-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Лимитированное зеленое издание альбома BRAT Чарли XCX 2024 года">
+                    <img src="brat-cover.JPG" 
+                         alt="Винил Charli XCX Brat танцевальный электронный альбом" 
                          itemprop="contentUrl"
                          loading="lazy">
                 </a>
-                <figcaption itemprop="caption">Arctic Monkeys — AM (2013)</figcaption>
+                <figcaption itemprop="caption">Charli XCX — BRAT</figcaption>
             </figure>
 
-            <!-- 5. Drake — Iceman -->
+            <!-- 5. Deftones — Diamond Eyes -->
             <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="iceman-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Студийный альбом Iceman канадского рэпера Дрейка на виниле">
-                    <img src="iceman-cover.JPG" 
-                         alt="Пластинка Drake Iceman хип-хоп альбом винил" 
+                <a href="diamond-eyes-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Альбом Diamond Eyes группы Deftones альтернативный метал винил">
+                    <img src="diamond-eyes-cover.JPG" 
+                         alt="Пластинка Deftones Diamond Eyes альт метал винил" 
                          itemprop="contentUrl"
                          loading="lazy">
                 </a>
-                <figcaption itemprop="caption">Drake — Iceman</figcaption>
+                <figcaption itemprop="caption">Deftones — Diamond Eyes</figcaption>
             </figure>
 
             <!-- 6. A$AP Rocky — Don't Be Dumb -->
@@ -100,7 +200,55 @@
                 <figcaption itemprop="caption">A$AP Rocky — Don't Be Dumb</figcaption>
             </figure>
 
-            <!-- 7. SZA — SOS -->
+            <!-- 7. A$AP Rocky — Hellboy -->
+            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="hellboy-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Микстейп Hellboy A$AP Rocky классика хип-хопа 2012 винил">
+                    <img src="hellboy-cover.JPG" 
+                         alt="Пластинка A$AP Rocky Hellboy хип-хоп микстейп" 
+                         itemprop="contentUrl"
+                         loading="lazy">
+                </a>
+                <figcaption itemprop="caption">A$AP Rocky — Hellboy</figcaption>
+            </figure>
+
+            <!-- 8. Billie Eilish — HIT ME HARD AND SOFT -->
+            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="hmhas-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Альбом Hit Me Hard and Soft Билли Айлиш на виниле 2024">
+                    <img src="hmhas-cover.JPG" 
+                         alt="Винил Billie Eilish Hit Me Hard and Soft поп альбом" 
+                         itemprop="contentUrl"
+                         loading="lazy">
+                </a>
+                <figcaption itemprop="caption">Billie Eilish — HIT ME HARD AND SOFT</figcaption>
+            </figure>
+
+            <!-- 9. Drake — Iceman -->
+            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="iceman-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Студийный альбом Iceman канадского рэпера Дрейка на виниле">
+                    <img src="iceman-cover.JPG" 
+                         alt="Пластинка Drake Iceman хип-хоп альбом винил" 
+                         itemprop="contentUrl"
+                         loading="lazy">
+                </a>
+                <figcaption itemprop="caption">Drake — Iceman</figcaption>
+            </figure>
+
+            <!-- 10. Backstreet Boys — Larger Than Life -->
+            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
+                <a href="larger-than-life-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Альбом Larger Than Life Backstreet Boys поп хиты 90-х винил">
+                    <img src="larger-than-life-cover.JPG" 
+                         alt="Винил Backstreet Boys Larger Than Life поп альбом" 
+                         itemprop="contentUrl"
+                         loading="lazy">
+                </a>
+                <figcaption itemprop="caption">Backstreet Boys — Larger Than Life</figcaption>
+            </figure>
+
+            <!-- 11. SZA — SOS -->
             <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
                 <a href="sos-cover.JPG" target="_blank" rel="noopener noreferrer"
                    title="Двойной альбом SOS певицы SZA на черном виниле RnB соул">
@@ -109,10 +257,10 @@
                          itemprop="contentUrl"
                          loading="lazy">
                 </a>
-                <figcaption itemprop="caption">SZA — SOS (2LP)</figcaption>
+                <figcaption itemprop="caption">SZA — SOS</figcaption>
             </figure>
 
-            <!-- 8. The Weeknd — Starboy -->
+            <!-- 12. The Weeknd — Starboy -->
             <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
                 <a href="starboy-cover.JPG" target="_blank" rel="noopener noreferrer"
                    title="Альбом Starboy The Weeknd при участии Daft Punk винил">
@@ -124,88 +272,40 @@
                 <figcaption itemprop="caption">The Weeknd — Starboy</figcaption>
             </figure>
 
-            <!-- 9. Tyler, the Creator — IGOR -->
+            <!-- 13. Pink Floyd — The Dark Side of the Moon -->
             <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="igor-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Альбом IGOR Tyler the Creator экспериментальный хип-хоп винил">
-                    <img src="igor-cover.JPG" 
-                         alt="Пластинка Tyler the Creator Igor альтернативный рэп" 
+                <a href="tdoss-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Альбом The Dark Side of the Moon Pink Floyd прогрессив рок винил">
+                    <img src="tdoss-cover.JPG" 
+                         alt="Пластинка Pink Floyd The Dark Side of the Moon классика" 
                          itemprop="contentUrl"
                          loading="lazy">
                 </a>
-                <figcaption itemprop="caption">Tyler, the Creator — IGOR</figcaption>
+                <figcaption itemprop="caption">Pink Floyd — The Dark Side of the Moon</figcaption>
             </figure>
 
-            <!-- 10. Billie Eilish — HIT ME HARD AND SOFT -->
+            <!-- 14. The Neighbourhood -->
             <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="hit-me-hard-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Альбом Hit Me Hard and Soft Билли Айлиш на виниле 2024">
-                    <img src="hit-me-hard-cover.JPG" 
-                         alt="Винил Billie Eilish Hit Me Hard and Soft поп альбом" 
+                <a href="the-neighbourhood-cover.jpeg" target="_blank" rel="noopener noreferrer"
+                   title="Альбом The Neighbourhood инди поп альтернативный рок винил">
+                    <img src="the-neighbourhood-cover.jpeg" 
+                         alt="Винил The Neighbourhood инди поп альбом" 
                          itemprop="contentUrl"
                          loading="lazy">
                 </a>
-                <figcaption itemprop="caption">Billie Eilish — HIT ME HARD AND SOFT</figcaption>
+                <figcaption itemprop="caption">The Neighbourhood</figcaption>
             </figure>
 
-            <!-- 11. Kendrick Lamar — DAMN. -->
+            <!-- 15. Blackpink — The Album -->
             <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="damn-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Альбом DAMN Кендрика Ламара пулитцеровский хип-хоп винил">
-                    <img src="damn-cover.JPG" 
-                         alt="Пластинка Kendrick Lamar Damn рэп альбом винил" 
+                <a href="thealbum-cover.JPG" target="_blank" rel="noopener noreferrer"
+                   title="Альбом The Album группы Blackpink кей поп винил 2020">
+                    <img src="thealbum-cover.JPG" 
+                         alt="Пластинка Blackpink The Album кей поп альбом" 
                          itemprop="contentUrl"
                          loading="lazy">
                 </a>
-                <figcaption itemprop="caption">Kendrick Lamar — DAMN.</figcaption>
-            </figure>
-
-            <!-- 12. Lana Del Rey — Born to Die -->
-            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="born-to-die-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Альбом Born to Die Ланы Дель Рей инди поп винил 2012">
-                    <img src="born-to-die-cover.JPG" 
-                         alt="Винил Lana Del Rey Born to Die инди поп альбом" 
-                         itemprop="contentUrl"
-                         loading="lazy">
-                </a>
-                <figcaption itemprop="caption">Lana Del Rey — Born to Die</figcaption>
-            </figure>
-
-            <!-- 13. Radiohead — OK Computer -->
-            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="ok-computer-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Альбом OK Computer Radiohead альтернативный рок винил 1997">
-                    <img src="ok-computer-cover.JPG" 
-                         alt="Пластинка Radiohead OK Computer альт рок классика" 
-                         itemprop="contentUrl"
-                         loading="lazy">
-                </a>
-                <figcaption itemprop="caption">Radiohead — OK Computer</figcaption>
-            </figure>
-
-            <!-- 14. Daft Punk — Random Access Memories -->
-            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="random-access-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Альбом Random Access Memories Daft Punk электронная музыка винил">
-                    <img src="random-access-cover.JPG" 
-                         alt="Винил Daft Punk Random Access Memories электроника" 
-                         itemprop="contentUrl"
-                         loading="lazy">
-                </a>
-                <figcaption itemprop="caption">Daft Punk — Random Access Memories</figcaption>
-            </figure>
-
-            <!-- 15. Tame Impala — Currents -->
-            <figure class="gallery-item" itemscope itemtype="https://schema.org/ImageObject">
-                <a href="currents-cover.JPG" target="_blank" rel="noopener noreferrer"
-                   title="Альбом Currents Tame Impala психоделический рок винил 2015">
-                    <img src="currents-cover.JPG" 
-                         alt="Пластинка Tame Impala Currents психоделик рок винил" 
-                         itemprop="contentUrl"
-                         loading="lazy">
-                </a>
-                <figcaption itemprop="caption">Tame Impala — Currents</figcaption>
+                <figcaption itemprop="caption">Blackpink — The Album</figcaption>
             </figure>
 
         </div>

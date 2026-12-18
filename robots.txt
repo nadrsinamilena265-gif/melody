@@ -1,5 +1,17 @@
 User-agent: *
-Disallow: /galery/
-Disallow: /admin/
 Allow: /
+Allow: /*.jpg$
+Allow: /*.jpeg$
+Allow: /*.JPG$
+Allow: /*.png$
+Allow: /*.PNG$
+Allow: /*.webp$
+Allow: /*.gif$
+Allow: /*.svg$
+
+Disallow: /admin/
+Disallow: /login.html
+Disallow: /cart.html
+
 Sitemap: https://nadrsinamilena265-gif.github.io/melody/sitemap.xml
+Sitemap: https://nadrsinamilena265-gif.github.io/melody/sitemap-gallery.xml

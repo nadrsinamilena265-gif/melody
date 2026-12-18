@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="https://www.yandex.ru/schemas/sitemap-image/1.1">
+
+    <!-- Страница Галерея -->
+    <url>
+        <loc>https://nadrsinamilena265-gif.github.io/melody/gallery.html</loc>
+        <lastmod>2026-12-18</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.8</priority>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/am-cover.JPG</image:loc>
+            <image:title>Arctic Monkeys — AM</image:title>
+            <image:caption>Виниловая пластинка Arctic Monkeys AM рок альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/arirang-cover.JPG</image:loc>
+            <image:title>BTS — ARIRANG</image:title>
+            <image:caption>Виниловая пластинка BTS Arirang новый корейский альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/blonde-cover.JPG</image:loc>
+            <image:title>Frank Ocean — Blonde</image:title>
+            <image:caption>Пластинка Frank Ocean Blonde лучший альбом десятилетия</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/brat-cover.JPG</image:loc>
+            <image:title>Charli XCX — BRAT</image:title>
+            <image:caption>Винил Charli XCX Brat танцевальный электронный альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/diamond-eyes-cover.JPG</image:loc>
+            <image:title>Deftones — Diamond Eyes</image:title>
+            <image:caption>Пластинка Deftones Diamond Eyes альт метал винил</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/dont-be-dumb-cover.JPG</image:loc>
+            <image:title>A$AP Rocky — Don't Be Dumb</image:title>
+            <image:caption>Винил A$AP Rocky Dont Be Dumb рэп альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/hellboy-cover.JPG</image:loc>
+            <image:title>A$AP Rocky — Hellboy</image:title>
+            <image:caption>Пластинка A$AP Rocky Hellboy хип-хоп микстейп</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/hmhas-cover.JPG</image:loc>
+            <image:title>Billie Eilish — HIT ME HARD AND SOFT</image:title>
+            <image:caption>Винил Billie Eilish Hit Me Hard and Soft поп альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/iceman-cover.JPG</image:loc>
+            <image:title>Drake — Iceman</image:title>
+            <image:caption>Пластинка Drake Iceman хип-хоп альбом винил</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/larger-than-life-cover.JPG</image:loc>
+            <image:title>Backstreet Boys — Larger Than Life</image:title>
+            <image:caption>Винил Backstreet Boys Larger Than Life поп альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/sos-cover.JPG</image:loc>
+            <image:title>SZA — SOS</image:title>
+            <image:caption>Пластинка SZA SOS современный ритм энд блюз винил</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/starboy-cover.JPG</image:loc>
+            <image:title>The Weeknd — Starboy</image:title>
+            <image:caption>Винил The Weeknd Starboy хиты поп музыка альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/tdoss-cover.JPG</image:loc>
+            <image:title>Pink Floyd — The Dark Side of the Moon</image:title>
+            <image:caption>Пластинка Pink Floyd The Dark Side of the Moon классика</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/the-neighbourhood-cover.jpeg</image:loc>
+            <image:title>The Neighbourhood</image:title>
+            <image:caption>Винил The Neighbourhood инди поп альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+        <image:image>
+            <image:loc>https://nadrsinamilena265-gif.github.io/melody/thealbum-cover.JPG</image:loc>
+            <image:title>Blackpink — The Album</image:title>
+            <image:caption>Пластинка Blackpink The Album кей поп альбом</image:caption>
+            <image:geo_location>Миасс, Россия</image:geo_location>
+        </image:image>
+
+    </url>
+
+</urlset>
